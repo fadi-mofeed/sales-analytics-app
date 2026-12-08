@@ -1,0 +1,49 @@
+/* css/styles.css */
+body {
+    background-color: #f4f6f9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.login-wrapper {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);
+}
+
+.kpi-card {
+    border: none;
+    border-radius: 12px;
+    transition: transform 0.2s ease;
+}
+
+.kpi-card:hover {
+    transform: translateY(-3px);
+}
+
+.nav-pills .nav-link {
+    color: #495057;
+    font-weight: 500;
+    border-radius: 8px;
+}
+
+.nav-pills .nav-link.active {
+    background-color: #0d6efd;
+    color: #fff;
+}
+
+.table th {
+    background-color: #f8f9fa;
+    white-space: nowrap;
+}
+
+.badge-achieved {
+    background-color: #198754;
+}
+
+.badge-warning-ach {
+    background-color: #ffc107;
+    color: #000;
+}
+
+.badge-unachieved {
+    background-color: #dc3545;
+}
